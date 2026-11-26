@@ -1,0 +1,6 @@
+{
+  "name": "JARVIS EA",
+  "description": "JARVIS AI EA BUILDER — Advanced AI Expert Advisor Generator, Code Analyzer, Strategy Library, and .mq5 Exporter for MetaTrader 5.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
